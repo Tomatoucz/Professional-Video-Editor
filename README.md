@@ -36,8 +36,8 @@ Po instalaci zahaj novou relaci Codexu a vyzkoušej krátkou úlohu se skutečn�
 
 ## Stažení
 
-- **[Balíček skillů](https://github.com/Tomatoucz/Professional-Video-Editor/releases/tag/v1.24.0)** obsahuje hlavní skill, související skilly, 12 profilů a převážnou část ukázek. Pro první instalaci stáhni soubor s příponou `-skilly.zip`.
-- **[Úplný produkční archiv](https://github.com/Tomatoucz/Professional-Video-Editor/releases/tag/v1.24.0)** navíc obsahuje pětiminutovou referenční ukázku Prusa Research a zdrojový archiv Velký reprint. Stáhni obě části `.zip.part01` a `.zip.part02` i soubor `SHA256SUMS.txt`. Obsah je určený pro soukromou práci a zdrojová média si ponechávají svoje licence.
+- **[Stáhnout opravený instalační ZIP](https://github.com/Tomatoucz/Professional-Video-Editor/releases/download/v1.24.0/professional-video-editor-1.24.0-skilly-opraveno.zip)**. Obsahuje hlavní skill, související skilly, 12 profilů a referenční ukázku Prusa Research. Pro novou instalaci použij tento soubor.
+- **[Úplný produkční archiv](https://github.com/Tomatoucz/Professional-Video-Editor/releases/tag/v1.24.0)** obsahuje i volitelný zdrojový archiv Velký reprint. Stáhni obě části `.zip.part01` a `.zip.part02` i soubor `SHA256SUMS.txt`. Obsah je určený pro soukromou práci a zdrojová média si ponechávají svoje licence.
 
 Na Windows spusť v adresáři se staženými částmi z terminálu `cmd.exe`:
 

@@ -1,9 +1,9 @@
 # Prvotní prompt pro instalaci
 
-Zkopíruj tento blok celý do nového chatu v Codexu s otevřeným repozitářem nebo rozbaleným ZIPem.
+[Stáhni opravený instalační ZIP](https://github.com/Tomatoucz/Professional-Video-Editor/releases/download/v1.24.0/professional-video-editor-1.24.0-skilly-opraveno.zip). Zkopíruj tento blok celý do nového chatu v Codexu s otevřeným repozitářem nebo rozbaleným ZIPem.
 
 ```text
-Nainstaluj Professional Video Editor z tohoto repozitáře nebo rozbaleného balíčku do mé instalace Codexu.
+Stáhni opravený instalační ZIP Professional Video Editor z https://github.com/Tomatoucz/Professional-Video-Editor/releases/download/v1.24.0/professional-video-editor-1.24.0-skilly-opraveno.zip a nainstaluj jej do mé instalace Codexu. Pokud je už tento konkrétní ZIP stažený nebo rozbalený, použij jej.
 
 Nejdřív projdi skutečný obsah. Najdi složku se SKILL.md, doprovodné skilly a případných 12 nativních profilů TOML. Když je dodaný archiv, ověř jeho integritu a prohlédni obsah před kopírováním. Použij můj CODEX_HOME, případně ~/.codex.
 
